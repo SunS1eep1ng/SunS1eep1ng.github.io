@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zhenyi Yi is a computer science undergraduate at SUSTech working on multi-agent communication and coordination.">
+  <title>{{ page.title }} · SUSTech</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header><nav aria-label="Main navigation">
+    <a class="home" href="{{ page.home_path }}#top">Homepage</a>
+    <a href="{{ page.home_path }}#about-me">About Me</a><a href="{{ page.home_path }}#ongoing-research">Ongoing Research</a>
+    <a href="{{ page.home_path }}#publications">Publications</a><a href="{{ page.home_path }}#education">Education</a>
+    <a href="{{ page.home_path }}#teaching">Teaching</a><a href="life.html">Life</a>
+  </nav></header>
+  <div class="shell" id="top">
+    <aside aria-label="Profile">
+      <img class="avatar" src="assets/avatar.jpg" alt="Zhenyi Yi’s GitHub avatar" width="132" height="132">
+      <h1>Zhenyi Yi <span lang="zh-CN">易镇毅</span></h1>
+      <p class="role">Computer Science Undergraduate</p><p class="institution">Southern University of Science and Technology</p>
+      <p class="location">Shenzhen, China</p>
+      <a class="cv" href="assets/Zhenyi_Yi_CV.pdf">Curriculum vitae <span>PDF</span></a><ul class="contacts">
+        <li><a href="mailto:12412501@mail.sustech.edu.cn">Email</a></li>
+        
+        <li><a href="https://github.com/SunS1eep1ng">GitHub</a></li>
+        <li><a href="https://dblp.org/pid/416/8512.html">DBLP</a></li>
+        <li><a href="https://orcid.org/0009-0005-1536-3626">ORCID</a></li>
+      </ul>
+    </aside>
+    <main id="content">{{ content }}</main>
+  </div>
+</body>
+</html>
