@@ -51,7 +51,9 @@ We study how warehouse robots can learn which neighbor should go first in a busy
 
 Yang Shen, **Zhenyi Yi**, Ziyi Zhao, Lijun Sun, Dongyang Li, Chin-Teng Lin, and Yuhui Shi
 
-*International Conference on Swarm Intelligence (ICSI), 2026* · [Code](https://github.com/yshenfab/MAAR)
+*International Conference on Swarm Intelligence (ICSI), 2026*
+
+[PDF (arXiv)](https://arxiv.org/pdf/2603.29632) · [Code](https://github.com/yshenfab/MAAR)
 
 I ran the experiments comparing a single agent, parallel subagents, and agent teams under the same time budget.
 
@@ -68,7 +70,9 @@ I ran the experiments comparing a single agent, parallel subagents, and agent te
 
 Yang Shen, Chonghao Cheng, Ziyi Zhao, Jialuo Zhu, **Zhenyi Yi**, Qi Zhao, Jian Yang, Yuhui Shi, and Chin-Teng Lin
 
-*[From Perception to Action](https://rcba-workshop.github.io/rss2026/accepted-papers.html), Robotics: Science and Systems Workshop, 2026* · [Code](https://github.com/yshenfab/xEI)
+*[From Perception to Action](https://rcba-workshop.github.io/rss2026/accepted-papers.html), Robotics: Science and Systems Workshop, 2026*
+
+[PDF (arXiv)](https://arxiv.org/pdf/2608.07154) · [OpenReview](https://openreview.net/forum?id=aecUusZZ4H) · [Code](https://github.com/yshenfab/xEI)
 
 </div>
 </div>
