@@ -19,7 +19,7 @@ My research interests include `Multi-LLM Collaboration`, `Multi-Agent Coordinati
 
 <div class="entry-copy" markdown="1">
 
-### Latent communication between language models
+### What Survives One Round of Latent Communication? Sending Private Evidence Before Workers See the Question
 
 I adapted five tasks so that three language-model agents each see different evidence and send one message before any of them knows the question. By changing one agent’s evidence and keeping the other two messages fixed, I can test whether the receiver uses the changed fact.
 
@@ -36,7 +36,7 @@ I conceived the project and am independently carrying out the experiments and wr
 
 <div class="entry-copy" markdown="1">
 
-### W3C · Multi-robot path finding
+### W3C: Learning Who-What-When Coordination for Heuristic Lifelong Multi-Agent Path Finding in Warehouse Automation
 
 W3C learns which nearby robots should exchange information and when to adjust their priorities. An existing path planner then uses those priorities to route the robots through busy aisles and avoid collisions.
 
