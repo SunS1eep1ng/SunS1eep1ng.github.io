@@ -21,7 +21,11 @@ My research interests include `Multi-LLM Collaboration`, `Multi-Agent Coordinati
 
 ### Latent communication between language models
 
-I study which private facts a language model can use when other agents send it hidden representations before they know what it will be asked.
+I adapted five tasks so that three language-model agents each see different evidence and send one message before any of them knows the question. By changing one agent’s evidence and keeping the other two messages fixed, I can test whether the receiver uses the changed fact.
+
+On arithmetic problems requiring all three sources, Qwen3-4B answered both versions correctly in **48 of 51 pairs** with aligned hidden states and **47 of 51** with the original token embeddings.
+
+I conceived the project and am independently carrying out the experiments and writing the manuscript. I plan to submit it to **ACL 2027**.
 
 </div>
 </div>
@@ -34,7 +38,11 @@ I study which private facts a language model can use when other agents send it h
 
 ### W3C · Multi-robot path finding
 
-We study how warehouse robots can learn which neighbor should go first in a busy aisle so the fleet can complete more tasks.
+W3C learns which nearby robots should exchange information and when to adjust their priorities. An existing path planner then uses those priorities to route the robots through busy aisles and avoid collisions.
+
+Across the Amazon and Symbotic warehouse maps, adding W3C to EPIBT increased the total number of completed tasks by **14.60%** over EPIBT alone.
+
+As co-first author, I implemented the full system, designed and ran all experiments, including the ablations, and contributed to writing the paper. The manuscript is **under review at AAMAS 2027**.
 
 </div>
 </div>
@@ -51,11 +59,11 @@ We study how warehouse robots can learn which neighbor should go first in a busy
 
 Yang Shen, **Zhenyi Yi**, Ziyi Zhao, Lijun Sun, Dongyang Li, Chin-Teng Lin, and Yuhui Shi
 
-*International Conference on Swarm Intelligence (ICSI), 2026*
+We compared a single agent, parallel subagents, and a team of specialists editing a language-model training script. With the same training budget per candidate, parallel subagents produced the most valid proposals and had the lowest crash rate.
+
+I designed and ran all experiments and contributed to writing the paper. Accepted at the *International Conference on Swarm Intelligence (ICSI), 2026*.
 
 [PDF (arXiv)](https://arxiv.org/pdf/2603.29632) · [Code](https://github.com/yshenfab/MAAR)
-
-I ran the experiments comparing a single agent, parallel subagents, and agent teams under the same time budget.
 
 </div>
 </div>
@@ -70,7 +78,9 @@ I ran the experiments comparing a single agent, parallel subagents, and agent te
 
 Yang Shen, Chonghao Cheng, Ziyi Zhao, Jialuo Zhu, **Zhenyi Yi**, Qi Zhao, Jian Yang, Yuhui Shi, and Chin-Teng Lin
 
-*[From Perception to Action](https://rcba-workshop.github.io/rss2026/accepted-papers.html), Robotics: Science and Systems Workshop, 2026*
+The prototype translates language instructions into robot skills and motion goals for a mobile platform with two OpenArm manipulators. Startup checks and dry runs exposed missing calibration and incomplete object models before physical execution.
+
+Accepted at *[From Perception to Action](https://rcba-workshop.github.io/rss2026/accepted-papers.html), Robotics: Science and Systems Workshop, 2026*
 
 [PDF (arXiv)](https://arxiv.org/pdf/2608.07154) · [OpenReview](https://openreview.net/forum?id=aecUusZZ4H) · [Code](https://github.com/yshenfab/xEI)
 
@@ -87,9 +97,9 @@ Yang Shen, Chonghao Cheng, Ziyi Zhao, Jialuo Zhu, **Zhenyi Yi**, Qi Zhao, Jian Y
 
 Yang Shen, Linrong Shi, Honglin Jin, **Zhenyi Yi**, Ziyi Zhao, Yuhui Shi, and Chin-Teng Lin
 
-*Accepted at the IEEE Symposium Series on Computational Intelligence (SSCI).*
+Each robot exchanges target locations with nearby robots, resolves competing claims, and can swap targets to shorten its path. In **all 750 fixed-density simulations**, swarms of 50–500 robots formed the specified shape within the time limit, with one robot at each target.
 
-Figure 3 shows 100, 200, and 300 robots forming the same shape. Each robot uses only local exchanges to find a target and resolve competing claims.
+Accepted at the *IEEE Symposium Series on Computational Intelligence (SSCI 2027)*. Proceedings forthcoming.
 
 </div>
 </div>
