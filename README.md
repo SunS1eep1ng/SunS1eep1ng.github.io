@@ -12,7 +12,7 @@
 
 ## 更新 CV 和样式
 
-进入 `assets` 文件夹，用 **Add file → Upload files** 上传新版公开简历，保留文件名 `Zhenyi_Yi_CV.pdf`。页面字体、间距和颜色在 `assets/site.css`，页面外框在 `_layouts/default.html`。
+进入 `assets` 文件夹，用 **Add file → Upload files** 上传新版公开简历，保留文件名 `Zhenyi_Yi_CV.pdf`。主页的 CV 链接会自动带上本次部署的版本号。更新时使用同一份申请版 PDF 替换站点文件。部署后从公开首页打开 Curriculum vitae，核对下载文件与本地定稿的 SHA-256。页面字体、间距和颜色在 `assets/site.css`，页面外框在 `_layouts/default.html`。
 
 ## 访问与协作
 
