@@ -104,6 +104,14 @@ Accepted at the *IEEE Symposium Series on Computational Intelligence (SSCI 2027)
 </div>
 </div>
 
+## Work Experience
+
+### PowerMeet · Freelance Software Developer
+
+**IPFcn** · August 2025–present
+
+I build and maintain PowerMeet for IPFcn using TypeScript, React, and Electron. Competition officials use the Windows app to time attempts, record results, and show live scores to spectators.
+
 ## Education
 
 **Southern University of Science and Technology** · Shenzhen, China  
