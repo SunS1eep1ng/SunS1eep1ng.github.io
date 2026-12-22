@@ -30,6 +30,8 @@ I conceived the project and am independently carrying out the experiments and wr
 </div>
 </div>
 
+## Publications
+
 <div class="entry" markdown="1">
 
 [![At a warehouse junction, a robot yields to let a queue pass. Open the full figure.](assets/w3c-preview.png)](assets/w3c.png)
@@ -42,12 +44,12 @@ W3C learns which nearby robots should exchange information and when to adjust th
 
 Across the Amazon and Symbotic warehouse maps, adding W3C to EPIBT increased the total number of completed tasks by **14.60%** over EPIBT alone.
 
-As co-first author, I implemented the full system, designed and ran all experiments, including the ablations, and contributed to writing the paper. The manuscript is **under review at AAMAS 2027**.
+As co-first author, I implemented the full system, designed and ran all experiments, including the ablations, and contributed to writing the paper.
+
+Accepted to **AAMAS 2027 Findings**.
 
 </div>
 </div>
-
-## Publications
 
 <div class="entry" markdown="1">
 
