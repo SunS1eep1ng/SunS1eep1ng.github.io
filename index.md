@@ -19,13 +19,13 @@ My research interests include `Multi-LLM Collaboration`, `Multi-Agent Coordinati
 
 <div class="entry-copy" markdown="1">
 
-### What Survives One Round of Latent Communication? Sending Private Evidence Before Workers See the Question
+### Tracing Private Facts Across Workers in One Round of Latent Communication
 
-I adapted five tasks so that three language-model agents each see different evidence and send one message before any of them knows the question. By changing one agent’s evidence and keeping the other two messages fixed, I can test whether the receiver uses the changed fact.
+A model can name a film’s director yet fail to identify another film by the same director. When different agents supplied the records, which message needs improvement?
 
-On arithmetic problems requiring all three sources, Qwen3-4B answered both versions correctly in **48 of 51 pairs** with aligned hidden states and **47 of 51** with the original token embeddings.
+Before seeing the question, each agent sends a set of vectors fitted to reconstruct a summary of its private records. A coordinator reads the decoded notes. I change one agent’s records and test whether the coordinator can retrieve the updated fact and match it to another agent’s evidence.
 
-I conceived the project and am independently carrying out the experiments and writing the manuscript. I plan to submit it to **ACL 2027**.
+I designed the study and am independently developing the evaluation pipeline and writing the paper. Planned submission to **ACL 2027**.
 
 </div>
 </div>
@@ -112,12 +112,22 @@ Accepted at the *IEEE Symposium Series on Computational Intelligence (SSCI 2027)
 
 **IPFcn** · August 2025–present
 
-I build and maintain PowerMeet for IPFcn using TypeScript, React, and Electron. Competition officials use the Windows app to time attempts, record results, and show live scores to spectators.
+I built and maintain PowerMeet for IPFcn using TypeScript, React, and Electron. For the past year, officials have used the Windows app to time attempts, record judges’ decisions, and display live scores at powerlifting meets.
+
+## Projects
+
+### Auto Research Harness · In development
+
+I’m integrating open-source tools to help coding agents consult previous results before launching new experiments. My goal is to avoid redundant runs and keep research codebases manageable.
 
 ## Education
 
 **Southern University of Science and Technology** · Shenzhen, China  
 Computer Science, undergraduate · Expected June 2028
+
+## Technical Skills
+
+Python, PyTorch, Transformers, LoRA fine-tuning, multi-GPU training, Docker, Git, TypeScript, React, and Electron.
 
 ## Teaching
 
