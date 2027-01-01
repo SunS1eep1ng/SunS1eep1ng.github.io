@@ -15,6 +15,25 @@ My research interests include `Multi-LLM Collaboration`, `Multi-Agent Coordinati
 
 <div class="entry" markdown="1">
 
+[![Research Harness coordinates reviewers and checks that the evidence still matches the draft before handoff.](assets/research-harness.png)](assets/research-harness.png)
+
+<div class="entry-copy" markdown="1">
+
+### Reuse or Rerun? Evidence-Guided Decisions in Multi-Agent Research
+
+**Zhenyi Yi** and Yang Shen (equal contribution), Linrong Shi, Ziyi Zhao, Lijun Sun, and Qi Zhao
+
+When two AI reviewers disagree about a result, can the team settle it with existing evidence, or does it need a new experiment? Our interactive demo lets visitors explore this question using predictions from a code search study on 765 CPython functions.
+
+Visitors can remove one correct prediction and watch the reported gain drop from 53 to 52. Research Harness detects the change and blocks the team from passing on a paragraph reviewed against the original data.
+
+Yang Shen and I ran the experiments, built the demo, and wrote the paper together. Submitted to the **AAMAS 2027 Demonstration Track**.
+
+</div>
+</div>
+
+<div class="entry" markdown="1">
+
 [![Three workers send messages before the receiver sees the question. Open the full figure.](assets/latent-preview.png)](assets/latent.png)
 
 <div class="entry-copy" markdown="1">
